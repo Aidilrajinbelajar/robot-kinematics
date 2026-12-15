@@ -1,5 +1,5 @@
 import math
-import os
+
 import pytest
 
 from diffdrive.kinematics import forward, integrate_pose, saturate
